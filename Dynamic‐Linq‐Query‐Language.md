@@ -374,6 +374,8 @@ Property | Type | Description
 `startedWithin` | `TimeSpan` | A span of time indicating the difference between when this step started (`startedAt`) and the current server time.
 `updatedWithin` | `TimeSpan` | A span of time indicating the difference between when this step was last updated (`updatedAt`) and the current server time.
 `hasChildren` | `Boolean` | Boolean indicating whether the step has child steps.
+`keywords` | `String[]` | Array of user-defined metadata strings associated with the step.
+`properties` | `Dictionary<String, String>` | Dictionary of string key-value pairs of user-defined metadata associated with the step.
 
 ### Constants
 
